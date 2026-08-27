@@ -6,7 +6,7 @@ public class Main {
     }
 
     static void mostrarMenu(){
-        
+
     }
 
 }
