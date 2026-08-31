@@ -1,0 +1,56 @@
+EL MENÚ DEBERÍA SER ALGO ASÍ:
+
+
+O1:
+
+- BIENVENIDO A EL JUEGO X!
+
+- ENTRAR AL JUEGO
+- SALIR
+
+O2 (ENTRAR DIRECTO AL JUEGO Y CREACIÓN DE PERSONAJE)
+- INGRESAR DATOS DE USUARIO (Nombre, apellido, edad)
+- ELEGIR ESTILO DE JUEGO (DC, MC, DFC y POR) 
+
+=== ESTILOS DE JUEGO ===
+- 1. Delantero centro
+- 2. Mediocampista
+- 3. Defensor central
+- 4. Portero
+- Ingresa tu elección:
+
+Luego de eso debería de preguntar a que club pertenece:
+
+=== SELECCIÓN DE CLUBES ===
+- 1. Barcelona
+- 2. U. de Chile
+- 3. Real Madrid
+- 4. Colo-Colo
+
+luego de hacer la lógica de la creación de personaje/jugador
+debería de haber un menú de juego que permita al usuario ver stats, jugar partidos o simularlos.
+
+=== MENÚ X ===
+- 1. Jugar partido
+- 2. Ver rival
+- 3. Ver estadisticas de usuario
+- 4. Salir
+
+(Se podría implementar una opción que permita ver la tabla de clasificaciones de equipo, además de añadir torneos, pero a futuro)
+
+- Las stats en la 3ra opción deberían ser:
+- 1. Partidos jugados = x
+- 2. Goles marcados = x
+- 3. Asistencias otorgadas = x
+
+luego de eso habría que hacer el código in-game:
+
+=== Minuto 0 (cada interración sumaria 15 minutos, permitiendo 6 por partido) ===
+- "En el minuto 15 se te acerca un defensor y planea robarte la pelota, que haces?
+- A) Intentar rebasarle y disparar | B) Disparo lejano hacia la porteria | C) Pasar la pelota a un compañero
+
+Las interraciones disponibles cambiarian según el estilo de juego del usuario.
+
+
+
+

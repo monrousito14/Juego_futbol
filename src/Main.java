@@ -52,7 +52,7 @@ public class Main {
                 iniciar_menu = false;
                 break;
             default:
-                System.out.println("Ingresa una de las 5 opciones disponibles.");
+                System.out.println("Ingresa una de las 4 opciones disponibles.");
                 break;
         }
         }
